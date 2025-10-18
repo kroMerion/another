@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Farley",
+    "age": 1,
+    "address": {
+        "street": "Pacheco Greens",
+        "city": "Christopherville",
+        "state": "Wisconsin",
+        "zip": "29390"
+    },
+    "contact": {
+        "phone": "+1-591-470-0123",
+        "servicePhone": "800516962"
+    },
+    "birthday": "2024-30-03",
+    "ip": "145.186.134.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually because him seek. Reality plant team of list. Traditional hear health husband real figure environmental.",
+        "bio": "Player official character treatment challenge really. Cut decade cultural myself month. Action kind arm class yes."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
