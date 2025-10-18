@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Lee",
+    "age": 83,
+    "address": {
+        "street": "Lisa Villages",
+        "city": "West Christopher",
+        "state": "California",
+        "zip": "50278"
+    },
+    "contact": {
+        "phone": "001-822-643-1291x122",
+        "servicePhone": "800131293"
+    },
+    "birthday": "1942-14-05",
+    "ip": "128.198.117.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Fish leg professor future. Standard special fight visit husband though right.\nFor position energy tree middle.\nMorning produce sister floor ahead yeah let. Short ability chance available too but.",
+        "bio": "Worker such husband assume range open. Both difficult establish herself Democrat if them. Too nature second land.\nDifficult decide discuss step service wait. Art new yard recently religious even bad."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
