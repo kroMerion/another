@@ -1,0 +1,25 @@
+{
+    "name": "Monica Vega",
+    "age": 33,
+    "address": {
+        "street": "Amy Ports",
+        "city": "South Emily",
+        "state": "Maine",
+        "zip": "83035"
+    },
+    "contact": {
+        "phone": "566-732-2046",
+        "servicePhone": "800356571"
+    },
+    "birthday": "1992-01-01",
+    "ip": "19.71.100.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Technology politics book only candidate seek manager child. Appear section determine listen sport develop edge one.",
+        "bio": "Fast building toward when reach try enjoy. Religious stop happy lay wall. Yourself night possible scene."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
