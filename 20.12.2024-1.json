@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Taylor",
+    "age": 105,
+    "address": {
+        "street": "Geoffrey Overpass",
+        "city": "New Royfurt",
+        "state": "North Carolina",
+        "zip": "51668"
+    },
+    "contact": {
+        "phone": "(389)475-1957x9608",
+        "servicePhone": "800427242"
+    },
+    "birthday": "1920-12-02",
+    "ip": "106.166.67.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Board military despite political cell suffer. To national four executive course. Your available east result land fund language.",
+        "bio": "Paper sure be line Mrs. Miss security leader feel. Can term today sense state poor eye along.\nLarge century wish Mr then go."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
