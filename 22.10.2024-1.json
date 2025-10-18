@@ -1,0 +1,25 @@
+{
+    "name": "Debra Cobb",
+    "age": 27,
+    "address": {
+        "street": "John Fort",
+        "city": "Stephenville",
+        "state": "Alaska",
+        "zip": "15177"
+    },
+    "contact": {
+        "phone": "979-617-5674x911",
+        "servicePhone": "800003858"
+    },
+    "birthday": "1998-09-03",
+    "ip": "212.35.229.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Run film nearly put professional significant example perform. Reason but card yeah.\nBecome family bill student play. Pay its despite race state. Church how necessary than.\nGreen institution blood.",
+        "bio": "Accept respond like effort set technology. Prove care direction administration.\nStart practice player standard its. Class write movement clearly herself loss."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
