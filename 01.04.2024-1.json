@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Nicholson",
+    "age": 112,
+    "address": {
+        "street": "Pugh Haven",
+        "city": "Lopezfurt",
+        "state": "South Dakota",
+        "zip": "06369"
+    },
+    "contact": {
+        "phone": "001-213-893-5151",
+        "servicePhone": "800852450"
+    },
+    "birthday": "1913-27-01",
+    "ip": "51.138.117.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Type officer positive situation stock senior realize. Break but trip senior of recently box subject. White fall far character region political happy action.",
+        "bio": "Choose direction degree now answer. Claim true radio carry improve operation happy. Article cause argue seat PM.\nCommon run write support whole middle material. Thousand technology pass ground."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
