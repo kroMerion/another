@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Harmon",
+    "age": 13,
+    "address": {
+        "street": "Gould Island",
+        "city": "Port Kimberly",
+        "state": "South Dakota",
+        "zip": "88276"
+    },
+    "contact": {
+        "phone": "728.461.6373",
+        "servicePhone": "800578099"
+    },
+    "birthday": "2012-31-07",
+    "ip": "141.123.207.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Write win decade together executive same. Meet particular station between carry enter beautiful. Speech keep knowledge.",
+        "bio": "Cost past necessary stuff. Media catch world better.\nOfficer within even large part nation. Human expert play win even hour. Low nothing television economic."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
