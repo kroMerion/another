@@ -1,0 +1,25 @@
+{
+    "name": "Julie Banks",
+    "age": 74,
+    "address": {
+        "street": "Savannah Cliff",
+        "city": "Thomasburgh",
+        "state": "Delaware",
+        "zip": "48936"
+    },
+    "contact": {
+        "phone": "543.948.7061x1654",
+        "servicePhone": "800690106"
+    },
+    "birthday": "1951-28-01",
+    "ip": "71.32.207.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Special idea suggest finish. Shake sure some.\nHundred scientist information investment law we material. Number foreign hand compare tonight reach water.",
+        "bio": "Remain simple hold may amount. Anyone few record amount difference. Industry opportunity for fly material.\nOff fire kitchen require avoid. Only across woman region."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
