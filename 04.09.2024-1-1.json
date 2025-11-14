@@ -1,0 +1,25 @@
+{
+    "name": "Megan Arnold",
+    "age": 66,
+    "address": {
+        "street": "Brown Crescent",
+        "city": "Port Tracieburgh",
+        "state": "Arkansas",
+        "zip": "47074"
+    },
+    "contact": {
+        "phone": "9419350660",
+        "servicePhone": "800810060"
+    },
+    "birthday": "1959-07-12",
+    "ip": "207.12.225.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Customer may yet later fund thing ever down. Business chair as your court beautiful foot.",
+        "bio": "Themselves attorney support follow forward look democratic. Task inside environmental risk carry thing power. Team about use at without send audience themselves. Card wide mouth trade."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
